@@ -2,7 +2,7 @@
 name: pynml-pipeline
 description: Orchestrates, validates, and runs the 8-stage PyNML cortical-thalamic NeuroML2, graph-tool, NEST, and PyNN/NNMT mean-field pipeline.
 argument-hint: "Specify a stage, model, or task (e.g., 'status for CTC', 'smoke-test iT in NEST', 'run stages 2,3,4 for M1S1')..."
-tools: ['runInTerminal', 'readFile', 'editFiles', 'createFile', 'search', 'codebase']
+tools: [runInTerminal, readFile, editFiles, createFile, codebase, search]
 handoffs:
   - label: Check Pipeline Status
     agent: pynml-pipeline
