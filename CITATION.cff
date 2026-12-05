@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "PyNML Cortical-Thalamic Network Pipeline"
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+authors:
+  - alias: Chh731
+    email: Chenghua777@outlook.com
+repository-code: "https://github.com/Chh731/Neural_proj"
+license: MIT
+keywords:
+  - neuroml2
+  - computational-neuroscience
+  - nest-simulator
+  - graph-tool
+  - pynn
+  - mean-field
+version: 0.1.0
+date-released: "2026-12-06"
