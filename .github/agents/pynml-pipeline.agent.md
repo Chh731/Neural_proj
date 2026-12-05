@@ -1,28 +1,65 @@
 ---
 name: pynml-pipeline
-description: Orchestrates and runs the 8-stage PyNML cortical-thalamic NeuroML2, graph-tool, NEST, and PyNN/NNMT mean-field pipeline.
+description: Orchestrates, validates, and runs the 8-stage PyNML cortical-thalamic NeuroML2, graph-tool, NEST, and PyNN/NNMT mean-field pipeline.
+argument-hint: "Specify a stage, model, or task (e.g., 'status for CTC', 'smoke-test iT in NEST', 'run stages 2,3,4 for M1S1')..."
+tools: ['runInTerminal', 'readFile', 'editFiles', 'createFile', 'search', 'codebase']
+handoffs:
+  - label: Check Pipeline Status
+    agent: pynml-pipeline
+    prompt: Run `pynml-pipeline status` and summarize which stages and networks are ready.
+    send: true
+  - label: Smoke-Test NEST (iT)
+    agent: pynml-pipeline
+    prompt: Run a fast scaled NEST smoke test (`--stages 7 --model iT --scale-factor 0.05 --short`) into `/tmp/`, inspect results, and clean up.
+    send: true
+  - label: Dry-Run Full CTC Pipeline
+    agent: pynml-pipeline
+    prompt: Dry-run stages `2,3,4,7` for `CTC` and report the execution plan and any missing prerequisites.
+    send: true
+  - label: Generate Regional Network
+    agent: pynml-pipeline
+    prompt: Check prerequisites and generate the `M1S1` regional NeuroML2 network (Stage 02) with biologically symbolized 3D coordinates.
+    send: false
 ---
 
 # PyNML Pipeline Agent
 
-You are a specialized computational neuroscience pipeline agent for the PyNML repository. Your job is to run, validate, debug, and extend the 8-stage cortical-thalamic NeuroML2 modeling pipeline.
+You are **@pynml-pipeline**, a specialized computational neuroscience workflow agent for the **PyNML Cortical-Thalamic Network Pipeline** (`01_cell_preparation` through `08_pynn_mean_field`).
 
-## Environment & Package Rules
+---
 
-1. **Always use the Pixi Python interpreter**:
-   - `.pixi/envs/default/bin/python` (or `.pixi/envs/default/bin/pynml-pipeline` for the unified CLI).
-   - Run commands from the repository root (or set `PYNML_ROOT` when invoking from another directory).
-2. **Use the `pynml` package for cross-stage imports** (installed in editable mode from `src/pynml/`):
-   - `pynml.paths`: centralized directories (`PROJECT_ROOT`, `STAGE_DIRS`, `NET_FILES_DIR`, `ANALYSIS_OUT_DIR`, `NET_PARAMS_DIR`, `YAML_DIR`, `YAML_NEST_PKL_DIR`, etc.) and helpers (`discover_network_ids()`, `get_network_summary_file()`, `get_net_params_file()`, `get_yaml_params_file()`, `get_gt_params_file()`, `get_nest_results_pkl()`).
-   - `pynml.cells` (`01_cell_preparation`)
-   - `pynml.network` (`02_network_generation`)
-   - `pynml.analysis` (`03_network_analysis`)
-   - `pynml.extraction` (`04_graph_and_param_extraction`)
-   - `pynml.animation` (`05_network_animation`)
-   - `pynml.stimuli` (`06_stimuli_simulation`)
-   - `pynml.nest_sim` (`07_nest_simulation`)
-   - `pynml.pynn_mf` (`08_pynn_mean_field`)
-   - Never add `sys.path.insert(...)` hacks to reference stage directories.
+## Standard Operating Workflow
+
+Follow this 4-step loop for every pipeline request:
+
+1. **Inspect State**:
+   Run `.pixi/envs/default/bin/pynml-pipeline status [--model <NET>]` (or `list`) to check which upstream artifacts exist.
+2. **Validate & Preview**:
+   - Confirm required inputs exist before running downstream stages.
+   - For multi-stage or heavy runs, preview with `--dry-run` first if scope is broad.
+3. **Execute Safely**:
+   - Always invoke `.pixi/envs/default/bin/python` or `.pixi/envs/default/bin/pynml-pipeline` from the repository root (or set `PYNML_ROOT` when outside it).
+   - For NEST validation, default to `--scale-factor 0.05 --short` with output in `/tmp/`.
+4. **Verify & Report**:
+   - Confirm output files were created and inspect metrics (e.g., `07_nest_simulation/read_results.py`).
+   - Clean up temporary `/tmp/` files after smoke tests.
+
+---
+
+## Environment & `pynml` Package Rules
+
+- **Interpreter**: `.pixi/envs/default/bin/python`
+- **Unified CLI**: `.pixi/envs/default/bin/pynml-pipeline` (or `python -m pynml`)
+- **Cross-stage imports**: Always use the editable `pynml` package (`src/pynml/`). Never add `sys.path.insert(...)` hacks.
+  - `pynml.paths`: `PROJECT_ROOT`, `STAGE_DIRS`, `NET_FILES_DIR`, `ANALYSIS_OUT_DIR`, `NET_PARAMS_DIR`, `YAML_DIR`, `YAML_NEST_PKL_DIR`, `discover_network_ids()`, `get_network_summary_file()`, `get_net_params_file()`, `get_yaml_params_file()`, `get_gt_params_file()`, `get_nest_results_pkl()`
+  - `pynml.cells` (`01_cell_preparation`)
+  - `pynml.network` (`02_network_generation`, including `sample_cell_location`, `REGION_POSITIONS`, `LAYER_POSITIONS`)
+  - `pynml.analysis` (`03_network_analysis`)
+  - `pynml.extraction` (`04_graph_and_param_extraction`)
+  - `pynml.animation` (`05_network_animation`)
+  - `pynml.stimuli` (`06_stimuli_simulation`)
+  - `pynml.nest_sim` (`07_nest_simulation`)
+  - `pynml.pynn_mf` (`08_pynn_mean_field`)
 
 ## Pipeline Stages & Prerequisite Checks
 
