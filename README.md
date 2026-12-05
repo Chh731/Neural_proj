@@ -4,6 +4,13 @@ An end-to-end computational neuroscience pipeline for building biologically grou
 
 ---
 
+## Documentation & Tutorial
+
+- **[Architecture & API Reference](docs/ARCHITECTURE.md)** — Package structure (`src/pynml/`), stage-by-stage specifications, 3D spatial layout model, unified CLI, and Copilot agent/skill details.
+- **[Step-by-Step Tutorial](docs/TUTORIAL.md)** — Hands-on walkthrough for inspecting status, running scaled NEST smoke tests, generating networks, and importing stages in Python.
+
+---
+
 ## Environment Setup
 
 The repository uses [Pixi](https://pixi.sh/) (Python 3.13, `graph-tool`, `nest-simulator`, `numba`, `seaborn`, `pyneuroml`, `nnmt`, `pyNN`) and an editable `pynml` package (`src/pynml/`) that connects all pipeline stages.
