@@ -8,6 +8,7 @@ __pycache__/
 build/
 dist/
 x86_64/
+*:Zone.Identifier
 
 # Large data, binaries, and generated pipeline outputs
 cell_files/
