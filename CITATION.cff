@@ -3,7 +3,9 @@ title: "PyNML Cortical-Thalamic Network Pipeline"
 message: "If you use this software, please cite it using the metadata from this file."
 type: software
 authors:
-  - alias: Chh731
+  - given-names: Hua
+    family-names: Cheng
+    alias: Chh731
     email: Chenghua777@outlook.com
 repository-code: "https://github.com/Chh731/Neural_proj"
 license: MIT
