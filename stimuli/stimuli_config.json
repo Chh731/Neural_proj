@@ -1,0 +1,60 @@
+{
+  "events": [
+    {
+      "type": "visual",
+      "start": 40,
+      "duration": 20,
+      "strength": 0.2,
+      "random_n": 60
+    },
+    {
+      "type": "TMS",
+      "start": 60,
+      "duration": 20,
+      "strength": 1.0,
+      "random_n": 30
+    },
+    {
+      "type": "visual",
+      "start": 80,
+      "duration": 20,
+      "strength": 0.2,
+      "random_n": 60
+    },
+    {
+      "type": "pain",
+      "start": 100,
+      "duration": 10,
+      "strength": 1.0,
+      "degree_top_percent": 12.0
+    },
+    {
+      "type": "TMS",
+      "start": 110,
+      "duration": 20,
+      "strength": 1.0,
+      "random_n": 30
+    },
+    {
+      "type": "pain",
+      "start": 130,
+      "duration": 10,
+      "strength": 1.0,
+      "degree_top_percent": 12.0
+    },
+    {
+      "type": "visual",
+      "start": 140,
+      "duration": 20,
+      "strength": 0.2,
+      "random_n": 60
+    },
+    {
+      "type": "TMS",
+      "start": 160,
+      "duration": 20,
+      "strength": 1.0,
+      "random_n": 30
+    }
+  ]
+}

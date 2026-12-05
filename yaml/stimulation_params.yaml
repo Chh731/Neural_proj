@@ -1,0 +1,20 @@
+# Stimulus parameter definitions expanded from comprehensive_dynamics_results/stimuli_config.json
+stimuli:
+  visual_stimuli:
+    description: "Visual flicker (2 Hz)"
+    amplitude: 5.0
+    frequency: 2.0
+    duration: 500
+    sim_time: 500
+  tactile_stimulation:
+    description: "Tactile transient (band-limited)"
+    amplitude: 5.0
+    frequency: 3.0
+    duration: 500
+    sim_time: 500
+  pain_stimuli:
+    description: "Pain / nociceptive (bipolar)"
+    amplitude: 7.0
+    frequency: 5.0
+    duration: 500
+    sim_time: 500

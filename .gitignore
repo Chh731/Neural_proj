@@ -1,0 +1,32 @@
+# pixi & python environments
+.pixi/*
+!.pixi/config.toml
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+x86_64/
+
+# Large data, binaries, and generated pipeline outputs
+cell_files/
+net_files/
+analysis_out/
+net_params/
+gt/
+plots/
+yaml_nest/
+nest_simulation_results/
+nest_optimization_results/
+PyNN_results/
+MF_optimized/
+stimuli_generation/
+stimulation_dynamics.gif
+jNeuroMLJar/
+moesm5/
+MOESM4_ESM.txt
+MOESM5_ESM.zip
+NMLCL*.zip
+debug_output.txt
+bash

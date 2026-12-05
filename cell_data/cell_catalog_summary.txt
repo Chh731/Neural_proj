@@ -1,0 +1,36 @@
+Category	Count
+PT	65
+IT	825
+CT	145
+TC	8
+
+Cortical_Layer	Count
+L1	70
+L23	215
+L4	230
+L5	260
+L6	260
+
+Thalamic_Subtype	Count
+intralaminar	2
+matrix	3
+core	3
+
+Combined_Category	Count
+CT_L1	5
+CT_L23	15
+CT_L4	30
+CT_L5	50
+CT_L6	45
+IT_L1	65
+IT_L23	195
+IT_L4	185
+IT_L5	190
+IT_L6	190
+PT_L23	5
+PT_L4	15
+PT_L5	20
+PT_L6	25
+TC_core	3
+TC_intralaminar	2
+TC_matrix	3

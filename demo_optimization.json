@@ -1,0 +1,280 @@
+{
+  "input_file": "network_params.yaml",
+  "timestamp": "2026-02-23T19:37:59.795283",
+  "parameter_suggestions": {
+    "current_parameters": {
+      "populations": [
+        "E",
+        "I"
+      ],
+      "N": [
+        800,
+        200
+      ],
+      "p": 0.2,
+      "g": 5.0,
+      "connection_rule": "fixed_indegree",
+      "neuron_type": "iaf_psc_delta",
+      "multapses": false,
+      "C": {
+        "val": 1.0,
+        "unit": "pF"
+      },
+      "tau_m": {
+        "val": 20.0,
+        "unit": "ms"
+      },
+      "tau_r": {
+        "val": 2.0,
+        "unit": "ms"
+      },
+      "V_0_rel": {
+        "val": 0.0,
+        "unit": "mV"
+      },
+      "V_th_rel": {
+        "val": 15.0,
+        "unit": "mV"
+      },
+      "E_L": {
+        "val": 0.0,
+        "unit": "mV"
+      },
+      "V_m": {
+        "val": 0.0,
+        "unit": "mV"
+      },
+      "tau_s": {
+        "val": 0.0,
+        "unit": "ms"
+      },
+      "d": {
+        "val": 1.0,
+        "unit": "ms"
+      },
+      "delay_dist": "none",
+      "j": {
+        "val": 0.8,
+        "unit": "mV"
+      },
+      "gaussianize": true,
+      "j_std": 0.2,
+      "nu_ext": {
+        "val": [
+          1017.73,
+          220.58
+        ],
+        "unit": "Hz"
+      },
+      "I_ext": {
+        "val": 1.0,
+        "unit": "pA"
+      }
+    },
+    "categories": {
+      "neuronal_properties": [
+        "C",
+        "tau_m",
+        "tau_r",
+        "V_th_rel",
+        "E_L",
+        "V_m"
+      ],
+      "synaptic_properties": [
+        "populations",
+        "p",
+        "g",
+        "neuron_type",
+        "multapses",
+        "tau_s",
+        "d",
+        "delay_dist",
+        "j",
+        "gaussianize",
+        "j_std"
+      ],
+      "network_topology": [
+        "N",
+        "connection_rule"
+      ],
+      "simulation_settings": [],
+      "stimulation_parameters": [
+        "nu_ext",
+        "I_ext"
+      ],
+      "other": [
+        "C.val",
+        "C.unit",
+        "tau_m.val",
+        "tau_m.unit",
+        "tau_r.val",
+        "tau_r.unit",
+        "V_0_rel",
+        "V_0_rel.val",
+        "V_0_rel.unit",
+        "V_th_rel.val",
+        "V_th_rel.unit",
+        "E_L.val",
+        "E_L.unit",
+        "V_m.val",
+        "V_m.unit",
+        "tau_s.val",
+        "tau_s.unit",
+        "d.val",
+        "d.unit",
+        "j.val",
+        "j.unit",
+        "nu_ext.val",
+        "nu_ext.unit",
+        "I_ext.val",
+        "I_ext.unit"
+      ]
+    },
+    "target_behavior": "Increase network stability while maintaining biological realism",
+    "constraints": null,
+    "ai_suggestions": "",
+    "timestamp": "2026-02-23T19:39:59.798103"
+  },
+  "optimized_parameters": {
+    "original_parameters": {
+      "populations": [
+        "E",
+        "I"
+      ],
+      "N": [
+        800,
+        200
+      ],
+      "p": 0.2,
+      "g": 5.0,
+      "connection_rule": "fixed_indegree",
+      "neuron_type": "iaf_psc_delta",
+      "multapses": false,
+      "C": {
+        "val": 1.0,
+        "unit": "pF"
+      },
+      "tau_m": {
+        "val": 20.0,
+        "unit": "ms"
+      },
+      "tau_r": {
+        "val": 2.0,
+        "unit": "ms"
+      },
+      "V_0_rel": {
+        "val": 0.0,
+        "unit": "mV"
+      },
+      "V_th_rel": {
+        "val": 15.0,
+        "unit": "mV"
+      },
+      "E_L": {
+        "val": 0.0,
+        "unit": "mV"
+      },
+      "V_m": {
+        "val": 0.0,
+        "unit": "mV"
+      },
+      "tau_s": {
+        "val": 0.0,
+        "unit": "ms"
+      },
+      "d": {
+        "val": 1.0,
+        "unit": "ms"
+      },
+      "delay_dist": "none",
+      "j": {
+        "val": 0.8,
+        "unit": "mV"
+      },
+      "gaussianize": true,
+      "j_std": 0.2,
+      "nu_ext": {
+        "val": [
+          1017.73,
+          220.58
+        ],
+        "unit": "Hz"
+      },
+      "I_ext": {
+        "val": 1.0,
+        "unit": "pA"
+      }
+    },
+    "suggested_changes": {},
+    "optimized_parameters": {
+      "populations": [
+        "E",
+        "I"
+      ],
+      "N": [
+        800,
+        200
+      ],
+      "p": 0.2,
+      "g": 5.0,
+      "connection_rule": "fixed_indegree",
+      "neuron_type": "iaf_psc_delta",
+      "multapses": false,
+      "C": {
+        "val": 1.0,
+        "unit": "pF"
+      },
+      "tau_m": {
+        "val": 20.0,
+        "unit": "ms"
+      },
+      "tau_r": {
+        "val": 2.0,
+        "unit": "ms"
+      },
+      "V_0_rel": {
+        "val": 0.0,
+        "unit": "mV"
+      },
+      "V_th_rel": {
+        "val": 15.0,
+        "unit": "mV"
+      },
+      "E_L": {
+        "val": 0.0,
+        "unit": "mV"
+      },
+      "V_m": {
+        "val": 0.0,
+        "unit": "mV"
+      },
+      "tau_s": {
+        "val": 0.0,
+        "unit": "ms"
+      },
+      "d": {
+        "val": 1.0,
+        "unit": "ms"
+      },
+      "delay_dist": "none",
+      "j": {
+        "val": 0.8,
+        "unit": "mV"
+      },
+      "gaussianize": true,
+      "j_std": 0.2,
+      "nu_ext": {
+        "val": [
+          1017.73,
+          220.58
+        ],
+        "unit": "Hz"
+      },
+      "I_ext": {
+        "val": 1.0,
+        "unit": "pA"
+      }
+    },
+    "change_summary": "Applied 0 parameter changes"
+  }
+}

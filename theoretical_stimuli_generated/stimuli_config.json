@@ -1,0 +1,60 @@
+{
+  "events": [
+    {
+      "type": "visual",
+      "start": 20,
+      "duration": 20,
+      "strength": 0.15,
+      "random_n": 40
+    },
+    {
+      "type": "electrical_current",
+      "start": 40,
+      "duration": 20,
+      "strength": 0.45,
+      "random_n": 20
+    },
+    {
+      "type": "visual",
+      "start": 60,
+      "duration": 20,
+      "strength": 0.15,
+      "random_n": 40
+    },
+    {
+      "type": "electrical_current",
+      "start": 80,
+      "duration": 20,
+      "strength": 0.45,
+      "random_n": 20
+    },
+    {
+      "type": "pain",
+      "start": 100,
+      "duration": 7,
+      "strength": 1.0,
+      "degree_top_percent": 5.0
+    },
+    {
+      "type": "electrical_current",
+      "start": 107,
+      "duration": 20,
+      "strength": 0.45,
+      "random_n": 20
+    },
+    {
+      "type": "pain",
+      "start": 127,
+      "duration": 7,
+      "strength": 1.0,
+      "degree_top_percent": 5.0
+    },
+    {
+      "type": "pain",
+      "start": 134,
+      "duration": 7,
+      "strength": 1.0,
+      "degree_top_percent": 5.0
+    }
+  ]
+}

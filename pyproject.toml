@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pynml-proj"
+version = "0.1.0"
+description = "Structured NeuroML / Graph-Tool / NEST / PyNN neural network pipeline"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.scripts]
+pynml-pipeline = "pynml.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

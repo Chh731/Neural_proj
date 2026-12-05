@@ -1,0 +1,20 @@
+[workspace]
+channels = ["https://prefix.dev/conda-forge", 'conda-forge']
+name = "pynml_proj"
+platforms = ['linux-64']
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+openmpi = ">=5.0.11,<6"
+openmpi-mpicc = ">=5.0.11,<6"
+openmpi-mpicxx = ">=5.0.11,<6"
+openmpi-mpifort = ">=5.0.11,<6"
+python = "3.13.*"
+pip = ">=26.2.2,<27"
+seaborn = ">=0.13.2,<0.14"
+graph-tool = ">=3.9,<4"
+numba = ">=0.68.1,<0.69"
+nest-simulator = ">=3.10,<4"
+huggingface_hub = ">=2.6.0,<3"

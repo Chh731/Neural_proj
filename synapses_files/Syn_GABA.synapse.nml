@@ -1,0 +1,4 @@
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2"  xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.neuroml.org/schema/neuroml2 https://raw.github.com/NeuroML/NeuroML2/development/Schemas/NeuroML2/NeuroML_v2.3.1.xsd" id="GABA_doc">
+    <expTwoSynapse id="GABAa" gbase="0.057nS" erev="-75mV" tauDecay="39ms" tauRise="8ms"/>
+    <expTwoSynapse id="GABAb" gbase="0.0169139nS" erev="-81mV" tauDecay="200ms" tauRise="180ms"/>
+</neuroml>

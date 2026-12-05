@@ -1,0 +1,13 @@
+{
+  "network": {
+    "N_exc": 800,
+    "N_inh": 200,
+    "connection_prob": 0.2,
+    "g_ratio": 5.0
+  },
+  "neuron": {
+    "tau_m": 20.0,
+    "V_th": 15.0,
+    "E_L": 0.0
+  }
+}

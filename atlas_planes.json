@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "source": "Approximate Paxinos-style coordinates (manual extraction, UNVERIFIED); additional image-space centroids from MOESM5 (Kleven et al. 2023)",
+    "units": "mm (stereotaxic, relative to bregma) unless otherwise noted",
+    "note": "Top-level nuclei entries are approximate Paxinos estimates (UNVERIFIED). A separate entry 'moesm5_image_space' contains centroids extracted from the MOESM5 source data bundled with Kleven et al. 2023 (image/atlas voxel coordinates). Converting MOESM5 image-space coordinates to stereotaxic mm requires a registration transform and is not performed here."
+  },
+  "planes": {
+    "ml": 2.15,
+    "ap": -2.90,
+    "dv": 5.50
+  },
+  "nuclei": {
+    "VPL": { "ml": 3.40, "ap": -3.60, "dv": 6.00 },
+    "VPM": { "ml": 2.50, "ap": -3.00, "dv": 6.00 },
+    "VL":  { "ml": 1.80, "ap": -2.50, "dv": 5.50 },
+    "VA":  { "ml": 1.50, "ap": -2.50, "dv": 5.50 },
+    "VM":  { "ml": 1.20, "ap": -2.30, "dv": 5.30 },
+    "PO":  { "ml": 2.50, "ap": -3.60, "dv": 5.80 }
+  }
+  ,
+  "moesm5_image_space": {
+    "coordinate_space": "moesm5 image/atlas coordinates (pixels/voxels-like); NOT stereotaxic mm",
+    "source_file": "moesm5/58221_3_source_data_654985_rxbjcs.unk",
+    "nuclei": {
+      "Posterior intralaminar nucleus": { "centroid": [220.60823247232472, 494.9024132841328, 276.37030996309966 ], "n_points": 271 },
+      "Ventral anterior thalamic nucleus": { "centroid": [247.76848183254344, 591.8039241706161, 272.4702906793049 ], "n_points": 2532 },
+      "Ventromedial thalamic nucleus": { "centroid": [247.6369660786974, 576.091538670285, 248.23450203527815 ], "n_points": 737 },
+      "Ventral posteromedial thalamic nucleus": { "centroid": [223.43291401006712, 553.1413963926175, 283.4646325503356 ], "n_points": 2384 },
+      "Ventral posterolateral thalamic nucleus": { "centroid": [261.1433771551724, 565.7587101293103, 281.8401138649425 ], "n_points": 2784 },
+      "Ventral posterior nucleus of the thalamus, parvicellular part": { "centroid": [205.80494252873564, 542.5635287356322, 265.0921724137931 ], "n_points": 87 },
+      "Posterior thalamic nucleus": { "centroid": [242.688265625, 544.7778470982142, 296.9729486607143 ], "n_points": 896 },
+      "Lateral posterior (pulvinar) complex of the dorsal thalamus": { "centroid": [247.77089285714285, 534.3670973389355, 324.7014418767507 ], "n_points": 1428 }
+    }
+  }
+}

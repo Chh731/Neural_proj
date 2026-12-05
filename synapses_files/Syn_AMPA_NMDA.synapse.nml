@@ -1,0 +1,4 @@
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2"  xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.neuroml.org/schema/neuroml2 https://raw.github.com/NeuroML/NeuroML2/development/Schemas/NeuroML2/NeuroML_v2.3.1.xsd" id="AMPA_NMDA_doc">
+    <alphaSynapse id="AMPA" gbase="3.67879441171e-07mS" erev="0.0mV" tau="2.0ms"/>
+    <blockingPlasticSynapse id="NMDA" gbase=".8nS" erev="0mV" tauDecay="13.3333e-3s" tauRise="1e-3s"/>
+</neuroml>
