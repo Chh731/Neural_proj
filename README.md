@@ -1,6 +1,6 @@
-# PyNML Cortical-Thalamic Network Pipeline
+# Neural_proj: Cortical-Thalamic Network Pipeline
 
-An end-to-end computational neuroscience pipeline for building biologically grounded cortical-thalamic NeuroML2 networks, analyzing their structure and graph-theoretic properties, visualizing 3D/SIRS dynamics, simulating external stimuli (TMS, visual, pain), running spiking network simulations in NEST, and validating/optimizing mean-field approximations with NNMT and PyNN.
+An end-to-end computational neuroscience pipeline built on **pyNeuroML**, **graph-tool**, **NEST**, **NNMT**, and **PyNN** for constructing biologically grounded cortical-thalamic NeuroML2 networks, analyzing their structure and graph-theoretic properties, visualizing 3D/SIRS dynamics, simulating external stimuli (TMS, visual, pain), running spiking network simulations in NEST, and validating/optimizing mean-field approximations.
 
 ---
 

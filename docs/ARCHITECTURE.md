@@ -1,6 +1,6 @@
-# PyNML Pipeline Architecture & Reference
+# Neural_proj Pipeline Architecture & Reference
 
-This document describes the architecture, Python package API, 3D spatial layout model, unified CLI, and Copilot agent/skill integration for the **PyNML Cortical-Thalamic Network Pipeline** (`Chh731/Neural_proj`).
+This document describes the architecture, Python package API, 3D spatial layout model, unified CLI, and Copilot agent/skill integration for **Neural_proj** (`Chh731/Neural_proj`), built on **pyNeuroML**, **graph-tool**, **NEST**, **NNMT**, and **PyNN**.
 
 ---
 

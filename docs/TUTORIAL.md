@@ -1,4 +1,4 @@
-# PyNML Pipeline Tutorial
+# Neural_proj Pipeline Tutorial
 
 This step-by-step tutorial walks through inspecting the pipeline, running a fast NEST smoke test, generating a NeuroML2 network with biologically symbolized 3D coordinates, importing stage modules in Python, and using the Copilot agent/skill.
 

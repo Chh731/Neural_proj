@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "PyNML Cortical-Thalamic Network Pipeline"
+title: "Neural_proj: Cortical-Thalamic Network Pipeline"
 message: "If you use this software, please cite it using the metadata from this file."
 type: software
 authors:
