@@ -1,0 +1,31 @@
+site_name: Neural_proj
+site_description: End-to-end 8-stage computational neuroscience pipeline built on pyNeuroML, graph-tool, NEST, NNMT, and PyNN.
+site_url: https://chh731.github.io/Neural_proj/
+repo_url: https://github.com/Chh731/Neural_proj
+repo_name: Chh731/Neural_proj
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.top
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Tutorial: TUTORIAL.md
+  - Architecture: ARCHITECTURE.md
+  - Hosting & Sponsors: HOSTING.md
